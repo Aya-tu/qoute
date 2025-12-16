@@ -1,0 +1,81 @@
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    min-height: 100svh;
+    max-width: 100svw;
+    background-image: linear-gradient(to right bottom , pink,white);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+h1{
+    color: rgb(195, 7, 101);
+    font-size: 50px;
+}
+i{
+    color: rgb(255, 22, 138);
+}
+.qoute{
+    width: 85%;
+    height: 400px;
+    background-color: white;
+    box-shadow: 5px 5px 10px rgb(207, 127, 163);
+    padding: 30px;
+    margin: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+
+    font-size: 30px;
+    border-radius: 20px;
+    position: relative;
+
+}
+blockquote p{
+    font-size: 20px;
+}
+.buttons{
+    display: flex;
+    gap: 20px;
+    position: absolute;
+    bottom: 80px;
+}
+button{
+    padding: 10px 20px;
+    font-size: 15px;
+    font-weight: 900;
+    border-radius: 18px;
+    color: hotpink;
+    background-color: white;
+    transition: .1s;
+}
+button:hover{
+    background-color: hotpink;
+    color: white;
+    transform: scale(0.99) translateY(-4px);
+}
+button:active{
+    background-color: black;
+    color: hotpink;
+    transform: scale(0.8);
+}
+
+
+footer{
+    height:10svh ;
+    width: 100%;
+    background-color: rgb(97, 10, 61);
+    position: fixed;
+    bottom: 0;
+    color: white;
+    font-size: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
